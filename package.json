@@ -26,13 +26,13 @@
 	"release-it": {
 		"github": {
 			"release": true
+		},
+		"git": {
+			"changelog": "npx auto-changelog --stdout --commit-limit false --unreleased --template https://raw.githubusercontent.com/release-it/release-it/master/templates/changelog-compact.hbs"
+		},
+		"hooks": {
+			"after:bump": "npx auto-changelog -p"
 		}
-	},
-	"git": {
-		"changelog": "npx auto-changelog --stdout --commit-limit false --unreleased --template https://raw.githubusercontent.com/release-it/release-it/master/templates/changelog-compact.hbs"
-	},
-	"hooks": {
-		"after:bump": "npx auto-changelog -p"
 	},
 	"allowScripts": {
 		"node-sass@9.0.0": true,
