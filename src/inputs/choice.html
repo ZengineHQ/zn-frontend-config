@@ -5,7 +5,7 @@
 		<div>
 			<p ng-if="field.mode === 'select'">Select a folder</p>
 
-			<input ng-if="field.mode === 'multi-select'" style="display: none" type="text" ng-model="editing.config[field.id + '_val']" />
+			<input ng-if="field.mode === 'multi-select'" style="display: none" type="text" ng-model="editing.config[field.id + '_val']">
 
 			<!-- Display folder choices -->
 			<div ng-repeat="(key, val) in getFolders(field, specs)" class="form-group">
@@ -48,7 +48,7 @@
 				<p ng-if="field.mode === 'select'">Select a choice</p>
 				<p ng-if="field.mode === 'score'">Score all choices</p>
 
-				<input ng-if="field.mode === 'multi-select'" style="display: none" type="text" ng-model="editing.config[field.id + '_val']" />
+				<input ng-if="field.mode === 'multi-select'" style="display: none" type="text" ng-model="editing.config[field.id + '_val']">
 
 				<!-- Display field choices -->
 				<div ng-repeat="choice in getChoices(field)" class="form-group">
